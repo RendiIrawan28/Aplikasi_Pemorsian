@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#7AC943</color>
+    <color name="primary_green_dark">#4CAF50</color>
+    <color name="primary_orange">#F59E0B</color>
+
+    <color name="bg_main">#101312</color>
+    <color name="bg_card">#1A1D1B</color>
+    <color name="bg_input">#171A18</color>
+
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#B9C0BA</color>
+    <color name="text_hint">#8A928C</color>
+
+    <color name="stroke_soft">#343A36</color>
+    <color name="divider_soft">#3A403B</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="badge_green">#1E3324</color>
+    <color name="badge_orange">#3A2A12</color>
+</resources>
